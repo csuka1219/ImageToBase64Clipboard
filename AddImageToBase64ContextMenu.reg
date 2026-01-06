@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\image\shell\Copy as Base64]
+@="Copy as Base64"
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\image\shell\Copy as Base64\command]
+@="wscript.exe \"C:\\Repositories\\Other\\ImageToBase64Clipboard\\RunHidden.vbs\" \"%1\""
